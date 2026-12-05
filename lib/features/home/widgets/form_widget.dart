@@ -123,8 +123,9 @@ class _FormWidgetState extends State<FormWidget> {
         if (isArabic) return 'ليس عربي " $char " هذا الحرف';
       } else if ((charCode >= 1569 && charCode <= 1610)) {
         // arabic
-        if (!isArabic)
+        if (!isArabic) {
           return 'the character " $char " is not an english character';
+        }
       } else {
         if (charCode == 32) {
           // space

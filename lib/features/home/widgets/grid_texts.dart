@@ -79,7 +79,7 @@ class GridTexts extends StatelessWidget {
           SvgPicture.asset('assets/error.svg'),
           Text(
             textAlign: TextAlign.center,
-            state.errormsg+'!',
+            '${state.errormsg}!',
             style: TextStyle(
               color: Colors.amber,
               fontSize: 30,
@@ -93,7 +93,7 @@ class GridTexts extends StatelessWidget {
 
   Widget _Loading_Method() {
     return Expanded(
-      child: Container(
+      child: SizedBox(
         width: double.infinity,
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
